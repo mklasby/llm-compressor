@@ -124,11 +124,7 @@ setup(
         "accelerate>=0.20.3,!=1.1.0",
         "pynvml",
         "pillow",
-        (
-            "compressed-tensors==0.10.2"
-            if BUILD_TYPE == "release"
-            else "compressed-tensors>=0.10.3a2"
-        ),
+        "compressed-tensors==0.10.2",
     ],
     extras_require={
         "dev": [
